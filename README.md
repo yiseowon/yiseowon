@@ -52,12 +52,3 @@ Image/Video/Vocal Synthesis  ·  Image Processing  ·  Swift Programming
 </p>
 
 <sub>Currently interested in native macOS utilities and expressive media technology.</sub>
-
-## Todo
-
-<!-- TODO:START -->
-- [ ] Opium 기기 자동 인식 구현
-- [ ] Opium 웹사이트 제작
-<!-- TODO:END -->
-
-<sub><a href="https://yiseowon.github.io/yiseowon/todo/admin.html">edit</a></sub>
