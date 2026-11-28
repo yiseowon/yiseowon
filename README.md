@@ -28,18 +28,27 @@ Image/Video/Vocal Synthesis  ·  Image Processing  ·  Swift Programming
 ## Tools
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/swift/F05138" width="42" height="42" align="middle" alt="Swift">
+  <img src="assets/tools/python.svg" width="42" height="42" align="middle" alt="Python" title="Python">
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" height="42" align="middle" alt="JavaScript">
+  <img src="assets/tools/pytorch.svg" width="42" height="42" align="middle" alt="PyTorch" title="PyTorch">
   &nbsp;&nbsp;
-  <img src="assets/logic-pro.png" width="51" height="51" align="middle" alt="Logic Pro">
+  <img src="assets/tools/opencv.svg" width="42" height="42" align="middle" alt="OpenCV" title="OpenCV">
   &nbsp;&nbsp;
-  <img src="assets/synthesizer-v.png" width="51" height="51" align="middle" alt="Synthesizer V">
+  <img src="assets/tools/comfyui.svg" width="42" height="42" align="middle" alt="ComfyUI" title="ComfyUI">
   &nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/vocaloid6-light.png">
-    <img src="assets/vocaloid6-dark.png" width="135" align="middle" alt="VOCALOID6">
-  </picture>
+  <img src="assets/tools/swift.svg" width="42" height="42" align="middle" alt="Swift" title="Swift">
+  &nbsp;&nbsp;
+  <img src="assets/tools/c.svg" width="42" height="42" align="middle" alt="C" title="C">
+  &nbsp;&nbsp;
+  <img src="assets/tools/cplusplus.svg" width="42" height="42" align="middle" alt="C++" title="C++">
+  &nbsp;&nbsp;
+  <img src="assets/tools/haskell.svg" width="42" height="42" align="middle" alt="Haskell" title="Haskell">
+  &nbsp;&nbsp;
+  <img src="assets/tools/fastapi.svg" width="42" height="42" align="middle" alt="FastAPI" title="FastAPI">
+  &nbsp;&nbsp;
+  <img src="assets/tools/postgresql.svg" width="42" height="42" align="middle" alt="PostgreSQL" title="PostgreSQL">
+  &nbsp;&nbsp;
+  <img src="assets/tools/codex.svg" width="42" height="42" align="middle" alt="Codex" title="Codex">
 </p>
 
 <sub>Currently interested in native macOS utilities and expressive media technology.</sub>
